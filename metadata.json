@@ -1,0 +1,6 @@
+{
+  "name": "AgriBridge",
+  "description": "Direct Farmer-to-Organization Agricultural Marketplace with AI-powered Tamil voice registration and transparent B2B trading.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
