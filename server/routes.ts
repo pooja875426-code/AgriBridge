@@ -1,4 +1,5 @@
-import { Router, Request, Response, NextFunction } from "express";
+import { Router } from "express";
+import type { Request, Response, NextFunction } from "express";
 import { randomUUID } from "crypto";
 import { extractAgriculturalVoiceData, transcribeTamilAudio } from "./gemini.ts";
 import { getSupabaseAdmin, getSupabaseAuthClient, getSupabaseConfigStatus } from "./supabase.ts";
