@@ -1,0 +1,13 @@
+-- ============================================================================
+-- AgriBridge Fictional Demonstration Data Reference (002)
+-- Note: Do NOT mix fictional demo records with real authenticated users.
+-- Real users register via Supabase Auth (/api/auth/register).
+-- Use this file only if you wish to inspect the fictional sample records
+-- or load demo showcase listings into a dedicated staging environment.
+-- ============================================================================
+
+-- Sample Reference Values (Fictional Demo Only):
+-- Farmer 1: Kumar | Villupuram | Paddy | 1000 Kg | INR 25/Kg
+-- Farmer 2: Ravi  | Cuddalore  | Paddy | 750 Kg  | INR 24/Kg
+-- Farmer 3: Selvi | Villupuram | Groundnut | 500 Kg | INR 60/Kg
+-- Organization: ABC Rice Mills | Requirement: 500 Kg Paddy
